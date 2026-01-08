@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+.header-container {
+    background-color: #add8e6;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.logo-box {
+    width: 25%; /* Sama dengan lebar sidebar */
+    text-align: center;
+}
+
+.title-box {
+    width: 75%; /* Area di atas form */
+    text-align: center; /* Teks otomatis ke tengah area form */
+}
+
+/* Sidebar */
+.menu-container {
+    text-align: center;
+    padding-top: 20px;
+    background-color: #ffffff;
+}
+
+.menu-button {
+    display: block;
+    background-color: #c00;
+    color: white;
+    padding: 10px;
+    margin: 5px auto;
+    text-decoration: none;
+    font-size: 11px;
+    width: 80%;
+}
+
+/* Form Area */
+.form-container {
+    padding: 40px;
+    background-color: #eeeeee;
+}
+
+.form-table {
+    margin-left: 100px; /* Geser form ke kanan sesuai panah */
+}
+
+.label-text {
+    text-align: left;
+    padding-right: 10px;
+    width: 60px;
+}
+
+input[type="text"] {
+    width: 250px;
+    padding: 5px;
+}
+
+textarea {
+    width: 400px;
+    height: 100px;
+}
+
+.btn-submit {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 412px; 
+    cursor: pointer;
+    margin-top: 10px;
+}
+/* Footer */
+.footer-container {
+    background-color: #add8e6;
+    height: 100%;
+    display: flex;
+    justify-content: center; /* Tengah horizontal */
+    align-items: center;     /* Tengah vertikal */
+    font-weight: bold;
+    font-size: 13px;
+    border-top: 1px solid #888888;
+}
